@@ -1,0 +1,6 @@
+numpy==2.5.4
+scipy==1.18.1
+mujoco==4.0.1
+onnxruntime==1.32.0
+sounddevice==0.5.6
+matplotlib==3.11.2

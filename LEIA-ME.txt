@@ -1,0 +1,17 @@
+SPOT V5 NO WINDOWS
+
+Em E:\TCC, abra INICIAR_ROBO.bat com duplo clique. Ele pode usar o
+ambiente Python tcc que ja existe no projeto.
+
+Para levar a simulacao para outro computador, copie toda esta pasta.
+Instale o Python 3.13 com o launcher py e execute INSTALAR_DEPENDENCIAS.bat
+uma vez, com internet. Em seguida, abra INICIAR_ROBO.bat. O ambiente
+criado pelo instalador fica em .venv, dentro desta pasta.
+
+No terminal, a partir desta pasta:
+    .\INICIAR_ROBO.bat --help
+    .\INICIAR_ROBO.bat --sem-visualizador --duracao 45
+    .\INICIAR_ROBO.bat --pose-incerta --acustica-ambiente
+
+O pacote contem o codigo, a cena e as malhas do MuJoCo, o modelo
+Silero VAD e os audios de voz, motor e sirene.
